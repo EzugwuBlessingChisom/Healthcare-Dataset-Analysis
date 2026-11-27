@@ -91,7 +91,9 @@ Two pages with slicers for admission date, admission type, insurance provider an
 
 ### Dashboard overview
 
-![Dashboard page 1: KPIs, patients by condition, billing by insurer, trend and length of stay by age group](images/dashboard-page-1.png)
+<img src="./OVERVIEW OF HEALTHCARE DASHBOARD 1.png" alt="Healthcare-Database-Analysis" width="100%">
+
+
 
 *Figure 1. Overview page. Source: cleaned dataset, 8 May 2019 to 7 May 2024.*
 
@@ -130,9 +132,6 @@ Arthritis is the most common condition, but only just.
 The gap between the top and bottom condition is 176 admissions, or 2.1%. Diabetes tops total billing, but it beats Arthritis by under $11,000 on a base of $215 million. Obesity has the highest average bill and Cancer the lowest, a difference of $554 (2.2%). A one-way ANOVA on billing by condition gives p = 0.15, so I can't call any of these differences real.
 
 **So what:** Ranking conditions by volume or cost would produce a list, but not a signal. Nothing here justifies prioritising one condition.
-
-<img src="./OVERVIEW OF HEALTHCARE DASHBOARD 1.png" alt="Healthcare-Database-Analysis" width="100%">
-
 
 ---
 
