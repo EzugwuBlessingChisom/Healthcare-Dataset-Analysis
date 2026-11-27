@@ -131,9 +131,7 @@ The gap between the top and bottom condition is 176 admissions, or 2.1%. Diabete
 
 **So what:** Ranking conditions by volume or cost would produce a list, but not a signal. Nothing here justifies prioritising one condition.
 
-![Health-Dataset-Analysis]
-(./OVERVIEW OF HEALTHCARE DASHBOARD.png)
-(./OVERVIEW OF HEALTHCARE DASHBOARD.png)
+<img src="./OVERVIEW OF HEALTHCARE DASHBOARD 1.png" alt="Healthcare-Database-Analysis" width="100%">
 
 
 ---
