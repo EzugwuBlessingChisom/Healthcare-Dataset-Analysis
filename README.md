@@ -92,7 +92,7 @@ Two pages with slicers for admission date, admission type, insurance provider an
 ### Dashboard overview
 
 <img src="./OVERVIEW OF HEALTHCARE DASHBOARD 1.png" alt="Healthcare-Database-Analysis" width="100%">
-
+<img src="./OVERVIEW OF HEALTHCARE DASHBOARD 2.png" alt="Healthcare-Database-Analysis" width="100%">
 
 
 *Figure 1. Overview page. Source: cleaned dataset, 8 May 2019 to 7 May 2024.*
